@@ -12,10 +12,14 @@ h1 {
   color: #f57c00;
 }
 
+h2 {
+  color: #f57c00;
+}
+
 table {
   
   width: 100%;
-  background-color: #101827;
+  background-color: #3a1c81;
 }
 
 th, td {
@@ -40,4 +44,17 @@ th {
   border: 10px solid #caaa89;
   border-radius: 10px;
   box-shadow: inset;
+}
+
+#Teamlogok {
+  float: right;
+  height: 260px;
+  width: 260px;
+  border: #101827 30px;
+  border-radius: 30px;
+  padding: 20px;
+}
+
+a {
+  color: wheat;
 }
