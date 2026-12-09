@@ -73,3 +73,13 @@ u {
   text-decoration: underline;
   color: rgb(110, 8, 179);
 }
+
+#Kobe {
+  width: 40%;
+  float: left;
+  display: block;
+  margin-right: 10px;
+  border:10px solid orangered ;
+  border-radius: 22px;
+  
+}

@@ -1,9 +1,9 @@
 body {
-    background-color: beige;
+    background-color:  #101827;
     color: black;
 }
 h1 {
-    color: #17408B;
+    color: orangered;
 }
 
 table {
@@ -23,13 +23,15 @@ th {
     color: white;
 }
 
-
+a {
+    color: wheat;
+}
 
 
 
 
 .mvp-cim {
-    color: #17408B;
+    color: orangered;
     text-align: center;
     font-size: 28px;
     margin-top: 40px;
