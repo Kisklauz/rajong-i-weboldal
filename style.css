@@ -58,3 +58,18 @@ th {
 a {
   color: wheat;
 }
+
+#pálya {
+  width: 55%;
+  float: left;
+ margin-right: 10px;
+  border: 10px solid orangered;
+border-radius: 10px; 
+display: block;
+
+}
+
+u {
+  text-decoration: underline;
+  color: rgb(110, 8, 179);
+}
